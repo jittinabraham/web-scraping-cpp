@@ -1,13 +1,24 @@
 [
     {
         "spice: small cardamom": {
-            "auctioneer": "green house cardamom mktg.india pvt. ltd",
-            "avg. price (rs./kg)": "2815.4",
-            "date of auction": "03-dec-2026",
-            "max price (rs./kg)": "3206.00",
-            "no.of lots": "245",
-            "qty arrived (kgs)": "63524.1",
-            "qty sold (kgs)": "60358.3"
+            "auctioneer": "rns spices",
+            "avg. price (rs./kg)": "2825.37",
+            "date of auction": "04-dec-2026",
+            "max price (rs./kg)": "3545.00",
+            "no.of lots": "207",
+            "qty arrived (kgs)": "55665.6",
+            "qty sold (kgs)": "54985.1"
+        }
+    },
+    {
+        "spice: small cardamom": {
+            "auctioneer": "idukki mahila cardamom producer company limited",
+            "avg. price (rs./kg)": "2736.41",
+            "date of auction": "04-dec-2026",
+            "max price (rs./kg)": "3502.00",
+            "no.of lots": "204",
+            "qty arrived (kgs)": "52806.5",
+            "qty sold (kgs)": "49820.5"
         }
     },
     {
