@@ -1,45 +1,45 @@
 [
     {
         "spice: small cardamom": {
-            "auctioneer": "south indian cardamom online auction private limited",
-            "avg. price (rs./kg)": "2548.3",
-            "date of auction": "16-dec-2026",
-            "max price (rs./kg)": "2928.00",
-            "no.of lots": "179",
-            "qty arrived (kgs)": "43796.3",
-            "qty sold (kgs)": "43140.1"
+            "auctioneer": "climate natural spices private limited",
+            "avg. price (rs./kg)": "2662.43",
+            "date of auction": "17-dec-2026",
+            "max price (rs./kg)": "3153.00",
+            "no.of lots": "119",
+            "qty arrived (kgs)": "24899.4",
+            "qty sold (kgs)": "24899.4"
         }
     },
     {
         "spice: small cardamom": {
-            "auctioneer": "sugandhagiri spices promoters&traders pvt ltd",
-            "avg. price (rs./kg)": "2546.57",
-            "date of auction": "16-dec-2026",
-            "max price (rs./kg)": "3470.00",
-            "no.of lots": "185",
-            "qty arrived (kgs)": "62244.9",
-            "qty sold (kgs)": "62244.9"
+            "auctioneer": "the cardamom planters marketing co-operative society limited",
+            "avg. price (rs./kg)": "2604.06",
+            "date of auction": "17-dec-2026",
+            "max price (rs./kg)": "3149.00",
+            "no.of lots": "270",
+            "qty arrived (kgs)": "90207.7",
+            "qty sold (kgs)": "85914.5"
         }
     },
     {
         "spice: large cardamom": {
-            "date": "10-dec-2026",
+            "date": "17-dec-2026",
             "market": "singtam",
-            "price (rs./kg)": "1475.00",
+            "price (rs./kg)": "1425.00",
             "type": "badadana"
         }
     },
     {
         "spice: large cardamom": {
-            "date": "10-dec-2026",
+            "date": "17-dec-2026",
             "market": "singtam",
-            "price (rs./kg)": "1375.00",
+            "price (rs./kg)": "1300.00",
             "type": "chotadana"
         }
     },
     {
         "spice: large cardamom": {
-            "date": "10-dec-2026",
+            "date": "17-dec-2026",
             "market": "gangtok",
             "price (rs./kg)": "1400.00",
             "type": "badadana"
@@ -47,7 +47,7 @@
     },
     {
         "spice: large cardamom": {
-            "date": "10-dec-2026",
+            "date": "17-dec-2026",
             "market": "gangtok",
             "price (rs./kg)": "1250.00",
             "type": "chotadana"
@@ -55,17 +55,17 @@
     },
     {
         "spice: large cardamom": {
-            "date": "10-dec-2026",
+            "date": "17-dec-2026",
             "market": "siliguri",
-            "price (rs./kg)": "1475.00",
+            "price (rs./kg)": "1500.00",
             "type": "badadana"
         }
     },
     {
         "spice: large cardamom": {
-            "date": "10-dec-2026",
+            "date": "17-dec-2026",
             "market": "siliguri",
-            "price (rs./kg)": "1315.00",
+            "price (rs./kg)": "1350.00",
             "type": "chotadana"
         }
     }
